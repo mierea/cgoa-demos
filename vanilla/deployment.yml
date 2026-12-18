@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: highway-animation
-        image: siddharth67/highway-animation:blue
+        image: siddharth67/highway-animation:green
         ports:
         - containerPort: 3000
         env:
